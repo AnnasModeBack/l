@@ -1,0 +1,12 @@
+name: ruang_gacha_shared
+description: Shared Neo-Brutalist Green theme, HEX link codec, popup, and touch wrapper for Ruang Gacha.
+version: 51.0.0+51
+publish_to: none
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter

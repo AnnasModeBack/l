@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ruang Gacha</string>
+    <string name="admin_label">Ruang Gacha Admin</string>
+    <string name="admin_description">Kelola profil kerja, ruang clone, dan kebijakan perangkat Ruang Gacha.</string>
+</resources>
